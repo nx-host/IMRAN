@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>অ্যাপ ডাউনলোড পেজ</title>
+    <!-- Tailwind CSS লোড করার জন্য -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter ফন্ট ব্যবহার করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* ইন্টার ফন্ট ডিফল্ট হিসেবে সেট করা */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="min-h-screen flex items-center justify-center p-6">
+        <div class="bg-white p-8 md:p-12 rounded-lg shadow-xl max-w-md w-full text-center">
+            
+            <!-- ডাউনলোড আইকন -->
+            <div class="flex justify-center mb-6">
+                <svg class="w-16 h-16 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                </svg>
+            </div>
+
+            <h1 class="text-3xl font-bold text-gray-800 mb-4">
+                অ্যাপ ডাউনলোড করুন
+            </h1>
+
+            <p class="text-gray-600 mb-8">
+                নিচের বাটনে ক্লিক করে 'app.apk' ফাইলটি ডাউনলোড করুন।
+            </p>
+
+            <!-- 
+                গুরুত্বপূর্ণ: 
+                নিচের 'href' অংশে আপনার .apk ফাইলের সঠিক পাথ বা URL দিন। 
+                যদি ফাইলটি একই ফোল্ডারে থাকে, তবে শুধু ফাইলের নাম (যেমন "app.apk") লিখলেই চলবে।
+                যদি এটি অন্য কোনো সার্ভারে থাকে, তবে সম্পূর্ণ URL (যেমন "https://example.com/files/app.apk") দিন।
+            -->
+            <a href="app.apk" 
+               download="app.apk" 
+               class="inline-block w-full bg-blue-600 text-white font-semibold py-4 px-8 rounded-lg shadow-md hover:bg-blue-700 transition-colors duration-300 transform hover:scale-105">
+                
+                ডাউনলোড করুন (app.apk)
+            </a>
+
+            <p class="text-xs text-gray-500 mt-6">
+                <strong>দ্রষ্টব্য:</strong> এই অ্যাপটি ইনস্টল করার জন্য আপনাকে আপনার ফোনের সেটিংসে "Unknown Sources" বা "অজানা উৎস" থেকে ইনস্টলেশন চালু করতে হতে পারে।
+            </p>
+
+        </div>
+    </div>
+
+</body>
+</html>
